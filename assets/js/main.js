@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-placeholder]').forEach(function(link){link.addEventListener('click',function(e){e.preventDefault();alert('Replace this placeholder with your '+link.dataset.placeholder+' URL before publishing.');});});

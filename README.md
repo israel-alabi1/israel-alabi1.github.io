@@ -1,35 +1,25 @@
-# Israel Alabi — Academic Website
+# Israel Alabi — Academic Website 2.0
 
-A static academic website for GitHub Pages.
+A static, responsive academic website built with HTML, CSS and lightweight JavaScript.
 
-## Site
+## Pages
 - Home
 - About
 - Research
 - Publications
 - Projects
+- Presentations
 - CV
 - Contact
 
-## Personalised details included
-- ORCID: https://orcid.org/0009-0008-1627-4942
-- GitHub: https://github.com/israel-alabi1
-- LinkedIn: https://www.linkedin.com/in/israel-alabi1
-- Personal email: israelalabi1@gmail.com
-- AIMS email: israel.alabi@aims-cameroon.org
-- CV: `assets/files/Israel_Alabi_CV.pdf`
-- Manuscript: submitted to *BMJ Health & Care Informatics* (2026)
+## Local preview
+Open `index.html` in a browser, or serve this directory with a local static HTTP server.
 
-## Publish with GitHub Pages
-1. Create a public repository named `israel-alabi1.github.io`.
-2. Upload the contents of this folder to the repository root.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch** and choose the `main` branch and `/ (root)` folder.
-5. Save and wait for the deployment to complete.
-6. The site will be available at `https://israel-alabi1.github.io/`.
+## Deployment
+Upload the contents of this directory to the root of the `israel-alabi1.github.io` repository and commit/push the changes. Keep the `assets` directory structure intact.
 
-## Future updates
-- Add Google Scholar after the manuscript is indexed.
-- Add manuscript/DOI link when available.
-- Update publication status as it progresses through peer review.
-- Replace or update the CV PDF when the CV changes.
+## Notes
+- The site distinguishes the public medRxiv preprint from the related journal manuscript currently under review.
+- The breast-ultrasound manuscript is labelled in preparation; external validation is not represented as completed.
+- The downloadable CV PDF has been refreshed to reflect the current research profile, manuscript statuses and 2026 presentations.
+- Presentation titles and supporting files are not invented; add them when verified.

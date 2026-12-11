@@ -23,3 +23,9 @@ Upload the contents of this directory to the root of the `israel-alabi1.github.i
 - The breast-ultrasound manuscript is labelled in preparation; external validation is not represented as completed.
 - The downloadable CV PDF has been refreshed to reflect the current research profile, manuscript statuses and 2026 presentations.
 - Presentation titles and supporting files are not invented; add them when verified.
+
+
+## Research repository links
+- Breast ultrasound classification: https://github.com/israel-alabi1/breast-lesion-classification
+- Childhood AML risk assessment: https://github.com/israel-alabi1/AML-Childhood-Classification
+- HPV vaccine hesitancy: source repository remains private; public medRxiv preprint and IndabaX poster links are provided on the project page.

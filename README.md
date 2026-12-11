@@ -1,1 +1,1 @@
-# Israel Alabi — Academic Website 
+# Israel Alabi Academic Website 
